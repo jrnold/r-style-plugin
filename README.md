@@ -2,7 +2,10 @@
 
 [![lint](https://github.com/jrnold/r-style-plugin/actions/workflows/lint.yml/badge.svg)](https://github.com/jrnold/r-style-plugin/actions/workflows/lint.yml)
 [![test](https://github.com/jrnold/r-style-plugin/actions/workflows/test.yml/badge.svg)](https://github.com/jrnold/r-style-plugin/actions/workflows/test.yml)
+[![version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjrnold%2Fr-style-plugin%2Fmain%2F.claude-plugin%2Fplugin.json&query=%24.version&label=version)](.claude-plugin/plugin.json)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+**Status: active.** Maintained and changing.
 
 A [Claude Code](https://claude.com/claude-code) plugin with style rules for R
 packages. Its `roxygen-style` skill covers wording and style
@@ -13,6 +16,13 @@ packages and from maintainer review comments; see
 
 It complements the `r-lib` skills: `r-package-development` covers workflow and
 `cran-extrachecks` covers CRAN requirements. This plugin covers prose style.
+
+## Install
+
+```text
+/plugin marketplace add jrnold/r-style-plugin
+/plugin install r-style@r-style
+```
 
 ## Skills
 
@@ -48,13 +58,6 @@ name, so install those too:
 
 ```
 /plugin marketplace add posit-dev/skills
-```
-
-## Install
-
-```
-/plugin marketplace add jrnold/r-style-plugin
-/plugin install r-style@r-style
 ```
 
 ## Checker
